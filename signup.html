@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Sign Up</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-tr from-indigo-400 to-indigo-700 flex items-center justify-center min-h-screen">
+    <div class="bg-white p-8 rounded-lg shadow-md w-full max-w-md">
+        <!-- Judul -->
+        <h1 class="text-2xl font-bold text-center mb-6">Sign Up</h1>
+        
+        <!-- Form Biodata Diri -->
+        <form action="Login2.html" method="POST" class="space-y-4">
+            <!-- Input Nama Lengkap -->
+            <div>
+                <label for="nama" class="block text-sm font-medium text-gray-700">Nama Lengkap</label>
+                <input type="text" id="nama" name="nama" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="Masukkan Nama">
+            </div>
+
+            <div>
+          <label class="block text-sm font-medium text-gray-700">Jenis Kelamin</label>
+          <div class="flex items-center space-x-4">
+            <label class="flex items-center space-x-2">
+              <input type="radio" name="gender" value="laki-laki" class="text-indigo-600 focus:ring-indigo-400">
+              <span class="text-gray-700 text-sm">Laki-laki</span>
+            </label>
+            <label class="flex items-center space-x-2">
+              <input type="radio" name="gender" value="perempuan" class="text-indigo-600 focus:ring-indigo-400">
+              <span class="text-gray-700 text-sm">Perempuan</span>
+            </label>
+            <label class="flex items-center space-x-2">
+              <input type="radio" name="gender" value="Others" class="text-indigo-600 focus:ring-indigo-400">
+              <span class="text-gray-700 text-sm">Tidak Ingin Memberi Tahu</span>
+            </label>
+          </div>
+        </div>
+            
+            <!-- Input Email -->
+            <div>
+                <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                <input type="email" id="email" name="email" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="Masukkan Email">
+            </div>
+            
+            <!-- Input Tanggal Lahir -->
+            <div>
+                <label for="tanggal_lahir" class="block text-sm font-medium text-gray-700">Tanggal Lahir</label>
+                <input type="date" id="tanggal_lahir" name="tanggal_lahir" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+            </div>
+            
+            <!-- Input Alamat -->
+            <div>
+                <label for="alamat" class="block text-sm font-medium text-gray-700">Alamat</label>
+                <textarea id="alamat" name="alamat" rows="3" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+            </div>
+            
+            <!-- Input Password -->
+            <div>
+                <label for="password" class="block text-sm font-medium text-gray-700">Password</label>
+                <input type="password" id="password" name="password" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="Masukkan Password">
+            </div>
+            
+            <!-- Input Konfirmasi Password -->
+            <div>
+                <label for="konfirmasi_password" class="block text-sm font-medium text-gray-700">Konfirmasi Password</label>
+                <input type="password" id="konfirmasi_password" name="konfirmasi_password" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="Konfirmasi Password">
+            </div>
+            
+            <!-- Tombol Submit -->
+            <button type="submit" class="w-full bg-indigo-600 text-white py-2 px-4 rounded-md hover:bg-indigo-700 transition-transform-    focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">Daftar</button>
+        </form>
+        
+        <!-- Navigasi ke Home -->
+        <div class="mt-4 text-center">
+            <a href="index.html" class="text-indigo-600 hover:text-indigo-800">Kembali ke Home</a>
+        </div>
+    </div>
+</body>
+</html>
